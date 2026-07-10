@@ -1,0 +1,8 @@
+{
+  "name": "Remix: PrimeShip Desktop",
+  "description": "برنامج احترافي لإدارة وطباعة بوالص الشحن لشركات الشحن الناشئة",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
